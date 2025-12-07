@@ -233,17 +233,39 @@ class AbletonMCP(ControlSurface):
             elif command_type == "get_scenes_info": response["result"] = self._get_scenes_info()
             
             elif command_type in [
-                "create_midi_track", "set_track_name", "create_clip", "add_notes_to_clip", 
-                "set_clip_name", "set_tempo", "fire_clip", "stop_clip", "start_playback", 
-                "stop_playback", "load_instrument_or_effect", "load_browser_item",
-                "add_clip_envelope_point", "clear_clip_envelope", "create_scene", 
-                "set_scene_name", "delete_scene", "fire_scene", "batch_edit_notes_in_clip",
-                "delete_notes_from_clip", "transpose_notes_in_clip", "create_audio_track", 
-                "set_clip_loop_parameters", "set_clip_follow_action", "quantize_notes_in_clip",
-                "randomize_note_timing", "set_note_probability", "import_audio_file",
-                "set_track_level", "set_track_pan",
-                "set_device_parameter", "batch_set_device_parameters" # TCP fallbacks
-                ]:
+                "create_midi_track",
+                "set_track_name",
+                "create_clip",
+                "add_notes_to_clip",
+                "set_clip_name",
+                "set_tempo",
+                "fire_clip",
+                "stop_clip",
+                "start_playback",
+                "stop_playback",
+                "load_instrument_or_effect",
+                "load_browser_item",
+                "add_clip_envelope_point",
+                "clear_clip_envelope",
+                "create_scene",
+                "set_scene_name",
+                "delete_scene",
+                "fire_scene",
+                "batch_edit_notes_in_clip",
+                "delete_notes_from_clip",
+                "transpose_notes_in_clip",
+                "create_audio_track",
+                "set_clip_loop_parameters",
+                "set_clip_follow_action",
+                "quantize_notes_in_clip",
+                "randomize_note_timing",
+                "set_note_probability",
+                "import_audio_file",
+                "set_track_level",
+                "set_track_pan",
+                "set_device_parameter",
+                "batch_set_device_parameters" # TCP fallbacks
+            ]:
                 response_q = queue.Queue()
                 def task_wrapper():
                     task_result = None
